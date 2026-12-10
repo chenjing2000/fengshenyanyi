@@ -17,17 +17,22 @@
 - [创作约定](AGENTS.md)
 - [核心纲领](docs/vision.md)
 - [基础世界观](world/foundations.md)
+- [阴阳、五行与天地关系](world/yin-yang-five-phases.md)
+- [太极与宇宙观研究](world/taiji-cosmology-research.md)
+- [灵气与天地环境](world/spiritual-field.md)
 - [生命与修行](world/life-cultivation.md)
 - [封神机制与政治冲突](world/investiture.md)
+- [文明与神仙秩序](world/civilizations-and-divine-order.md)
 - [人物与势力](characters/factions.md)
 - [法宝和神通](artifacts/mechanisms.md)
 - [故事设想](outline/story-seeds.md)
 - [逻辑审查与待决问题](docs/logic-audit.md)
 - [资料来源与原著审读计划](original/README.md)
+- [下一会话交接说明](docs/handoff.md)
 
 ## 设定状态
 
-文档中的 `已同意` 指已确认的创作方向；`候选` 指尚需审查的具体方案；`待决` 指有意保留的问题。创作讨论可以推翻候选设定。所有文本均为改编项目工作稿，不是原著内容。
+文档中的“已同意”指已确认的创作方向；“候选”指尚需审查的具体方案；“待决”指有意保留的问题。创作讨论可以推翻候选设定。所有文本均为改编项目工作稿，不是原著内容。
 
 ## 阶段
 
